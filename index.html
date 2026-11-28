@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiran Dhongadi — Full-Stack Developer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta
+    name="description"
+    content="Kiran Dhongadi — Computer Science undergraduate and Full-Stack (MERN) Developer building web applications with React, Node.js, Express, and MongoDB."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle interactive dot-grid background (inspired by ReactBits DotGrid / Aceternity Grid) -->
+  <canvas id="dot-grid-bg" aria-hidden="true"></canvas>
+  <div class="ambient-wash" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Kiran Dhongadi home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Kiran Dhongadi</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#background">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-top">
+        <div class="portrait-wrap">
+          <img
+            src="profileIMG.jpeg"
+            alt="Kiran Dhongadi"
+            class="portrait"
+            width="112"
+            height="112"
+          />
+        </div>
+
+        <div class="hero-meta">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.E. CSE '26</span>
+          </div>
+          <h1 id="hero-name">Kiran Dhongadi</h1>
+          <p class="hero-role">Full-Stack Developer (MERN)</p>
+        </div>
+      </div>
+
+      <p class="hero-bio">
+        Computer Science undergraduate at BGMIT building full-stack web applications with
+        React, Node.js, Express, and MongoDB. Focused on clean component structure,
+        predictable REST APIs, and straightforward interfaces.
+      </p>
+
+      <div class="hero-actions">
+        <a
+          href="https://github.com/kirandhongadi7"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          GitHub
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/kiran-dhongadi-178009384/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="https://drive.google.com/file/d/1RhcetSgWrEIzP98n9gJFgj5K3fL2OKUY/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary"
+        >
+          Resume
+        </a>
+        <button type="button" class="btn btn-ghost" id="copy-email-hero" data-email="kirandhongadi7799@gmail.com">
+          Copy Email
+        </button>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="section-head">
+        <h2>Experience</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3>Full Stack Developer Intern (MERN Stack)</h3>
+            <p class="entry-org">TalentSpotify · Remote</p>
+          </div>
+          <span class="entry-date">May – June 2026</span>
+        </div>
+
+        <ul class="bullet-list">
+          <li>
+            Built 4+ responsive dashboard modules with a clean UI across desktop and mobile viewports.
+          </li>
+          <li>
+            Refactored a 1,500+ line React codebase into 20+ reusable components to improve maintainability and readability.
+          </li>
+          <li>
+            Integrated 10+ reusable UI components and restructured the frontend architecture, reducing code duplication.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="projects-list">
+        <article class="project-card">
+          <div class="project-top">
+            <div>
+              <h3>LeadFlow CRM</h3>
+              <p class="project-sub">Full-Stack Lead &amp; Sales Management App</p>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://leadflow-crm-h5oo.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link link-live"
+              >
+                <span class="live-indicator" aria-hidden="true"></span>
+                Live
+              </a>
+              <a
+                href="https://github.com/kirandhongadi7/leadflow-crm"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                Code
+              </a>
+            </div>
+          </div>
+
+          <ul class="bullet-list">
+            <li>
+              Manage leads across 5 pipeline stages with full CRUD, agent assignment, and lead comments.
+            </li>
+            <li>
+              4 URL-synced filters (agent, status, source, tags) with sorting by priority and closing timeline.
+            </li>
+            <li>
+              4 interactive Chart.js visualizations tracking deal closures, pipeline status, and agent performance.
+            </li>
+            <li>
+              4 React Context providers managing global state across 7 application views.
+            </li>
+          </ul>
+
+          <div class="stack-row" aria-label="LeadFlow CRM tech stack">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>MongoDB</span>
+            <span>Mongoose</span>
+            <span>Chart.js</span>
+            <span>Bootstrap</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div>
+              <h3>Aura Ethnic</h3>
+              <p class="project-sub">Full-Stack E-Commerce Application</p>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://clothing-e-commerce-cx5h.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link link-live"
+              >
+                <span class="live-indicator" aria-hidden="true"></span>
+                Live
+              </a>
+              <a
+                href="https://github.com/kirandhongadi7/Clothing-E-Commerce/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                Code
+              </a>
+            </div>
+          </div>
+
+          <ul class="bullet-list">
+            <li>
+              9 responsive pages covering product browsing, cart, wishlist, checkout, and order management.
+            </li>
+            <li>
+              3 authentication APIs using JWT and bcrypt for user registration and login.
+            </li>
+            <li>
+              REST APIs across 7 modules: products, categories, auth, cart, wishlist, addresses, and orders.
+            </li>
+            <li>
+              React Context and <code>useMemo</code> for state, product search, filtering, and price sorting, plus a checkout flow with saved addresses, discounts, COD, and order history.
+            </li>
+          </ul>
+
+          <div class="stack-row" aria-label="Aura Ethnic tech stack">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>MongoDB</span>
+            <span>Bootstrap</span>
+            <span>JWT</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <h2>Skills</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <span class="skill-label">Languages</span>
+          <div class="skill-items">
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>C / C++</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Frontend</span>
+          <div class="skill-items">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>React.js</span>
+            <span>Tailwind CSS</span>
+            <span>Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Backend</span>
+          <div class="skill-items">
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>REST APIs</span>
+            <span>JWT</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Database &amp; Tools</span>
+          <div class="skill-items">
+            <span>MongoDB</span>
+            <span>Mongoose</span>
+            <span>Git</span>
+            <span>GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certification & Achievements -->
+    <section id="background" class="section">
+      <div class="section-head">
+        <h2>Education &amp; Recognition</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="two-col">
+        <div class="block">
+          <h3 class="block-title">Education</h3>
+          <div class="edu-item">
+            <div class="edu-top">
+              <strong>B.E. — Computer Science &amp; Engineering</strong>
+              <span class="mono-meta">2022 – 2026</span>
+            </div>
+            <p class="muted">
+              BGMIT (Biluru Gurubasava Mahaswamiji Institute of Technology), Mudhol
+            </p>
+            <p class="cgpa">CGPA: 8.03</p>
+          </div>
+
+          <h3 class="block-title spaced-top">Certification</h3>
+          <div class="edu-item">
+            <div class="edu-top">
+              <strong>Full Stack Web Development — 100xDevs</strong>
+              <span class="mono-meta">June 2025</span>
+            </div>
+            <p class="muted">
+              MongoDB, Express.js, React.js, Node.js, JavaScript, REST APIs, and JWT Authentication.
+            </p>
+            <a
+              href="https://drive.google.com/file/d/1UP5_x6m7a6D7JQd5kq8N1GVaBBVfO2VM/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-link"
+            >
+              View Certificate
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H8M17 7V16" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3 class="block-title">Achievements</h3>
+          <ul class="bullet-list compact">
+            <li>
+              <strong>2nd Prize</strong> — Coding Debug Competition at BGMIT College (College-level).
+            </li>
+            <li>
+              Cleared <strong>5 of 6 rounds</strong> in the VTU Inter-College Coding Debug Competition (State-level).
+            </li>
+            <li>
+              <strong>3-time District Level Champion</strong> in Competitive Badminton.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <p class="contact-note">
+        Open to full-stack / frontend software engineering roles and internships. Reach out directly:
+      </p>
+
+      <div class="contact-grid">
+        <a href="mailto:kirandhongadi7799@gmail.com" class="contact-item">
+          <span class="contact-label">Email</span>
+          <span class="contact-val">kirandhongadi7799@gmail.com</span>
+        </a>
+
+        <a href="tel:+918073640695" class="contact-item">
+          <span class="contact-label">Phone</span>
+          <span class="contact-val">+91-8073640695</span>
+        </a>
+
+        <a
+          href="https://github.com/kirandhongadi7"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-item"
+        >
+          <span class="contact-label">GitHub</span>
+          <span class="contact-val">github.com/kirandhongadi7</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/kiran-dhongadi-178009384/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-item"
+        >
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-val">Kiran Dhongadi</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Kiran Dhongadi</span>
+      <span class="footer-right">Built with HTML, CSS &amp; JS</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    Email copied to clipboard
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
